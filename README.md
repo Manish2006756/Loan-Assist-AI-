@@ -64,8 +64,19 @@ Copy `.env.example` to `.env` (PowerShell: `Copy-Item .env.example .env`; Linux/
 python scripts/init_db.py
 uvicorn app.main:app --reload
 ```
+## Run LoanAssist-AI Locally
+
+### Start the Backend
+
+```powershell
 cd C:\Users\manish\Downloads\LoanAssist-AI\LoanAssist-AI
+
 ..\venv\Scripts\python.exe -m uvicorn app.main:app --reload
+```
+
+### Open Application
+
+http://127.0.0.1:8000/
 
 
 Open [Swagger UI](http://127.0.0.1:8000/docs). Run the login endpoint, copy the returned access token, choose **Authorize**, and paste the token value. The seeded records represent a fixed demonstration snapshot. The initializer can run again on the same database.
