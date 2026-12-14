@@ -1,0 +1,25 @@
+:root { font-family: Inter, "Segoe UI", sans-serif; color: #17352e; background: #f5f7f3; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #174f44; color: white; padding: 1rem max(5vw, 1rem); display: flex; align-items: center; justify-content: space-between; min-height: 4.5rem; }
+header strong { font: bold 1.55rem Georgia, serif; }
+main { max-width: 72rem; margin: 3rem auto; padding: 0 1rem; }
+h1, h2 { font-family: Georgia, serif; margin: 0 0 1.2rem; }
+h1 { font-size: clamp(2rem,4vw,3rem); }
+section { background: white; padding: clamp(1.2rem,3vw,2rem); border: 1px solid #d7e2d9; border-radius: 12px; }
+#signin { max-width: 28rem; margin: 5vh auto 0; }
+form, label { display: grid; gap: .5rem; }
+form { gap: 1rem; }
+input, textarea, button { font: inherit; border-radius: 6px; padding: .75rem; }
+input, textarea { border: 1px solid #81958e; width: 100%; }
+textarea { min-height: 5rem; resize: vertical; }
+button { background: #176250; color: white; border: 1px solid #3e8678; cursor: pointer; }
+button:disabled { opacity: .65; }
+details { margin-top: 1.5rem; }
+.grid { display: grid; grid-template-columns: 2fr 3fr; gap: 1rem; align-items: start; }
+.chat { grid-row: span 2; }
+#messages { max-height: 52vh; overflow: auto; }
+article { padding: .8rem 0; border-top: 1px solid #dde4de; overflow-wrap: anywhere; }
+article p { white-space: pre-wrap; margin: .4rem 0; line-height: 1.5; }
+#status { text-align: center; }
+@media(max-width: 700px) { .grid { display: flex; flex-direction: column; } section { width: 100%; } main { margin-top: 1.5rem; } }

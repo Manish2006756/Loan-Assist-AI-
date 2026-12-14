@@ -1,0 +1,5 @@
+[
+  {"id":"POL-01","title":"Application review","keywords":["review","application","approval","delay","processing"],"content":"In this fictional bank, review normally takes five working days after all requested documents arrive. Support can investigate a delay."},
+  {"id":"POL-02","title":"Early repayment","keywords":["prepayment","prepay","foreclosure","early","repayment"],"content":"Synthetic borrowers may request an early repayment quote. The support team confirms the amount before any payment."},
+  {"id":"POL-03","title":"Missed instalment","keywords":["missed","late","overdue","penalty","emi"],"content":"For a missed instalment, contact support to review the scheduled payment and available assistance. The demo does not assess a penalty."}
+]

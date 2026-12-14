@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoanAssist AI · Customer portal</title>
+  <link rel="stylesheet" href="/assets/portal.css"><script defer src="/assets/portal.js"></script>
+</head>
+<body>
+  <header><strong>LoanAssist AI</strong><button id="logout" hidden>Sign out</button></header>
+  <main>
+    <section id="signin">
+      <h1>Customer sign in</h1>
+      <form id="login">
+        <label>Email<input name="email" type="email" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button>Sign in</button>
+      </form>
+      <details><summary>Demo sign-in details</summary><p>asha@example.test<br>SyntheticDemo!42</p></details>
+    </section>
+    <div id="dashboard" hidden>
+      <h1 id="welcome">My account</h1>
+      <div class="grid">
+        <section><h2>My loans</h2><div id="loans"></div></section>
+        <section class="chat"><h2>Chat with LoanAssist</h2><div id="messages" role="log"></div>
+          <form id="chat"><label>Your message<textarea name="message" required maxlength="4000" placeholder="Ask about your loan or describe a problem"></textarea></label><button>Send message</button></form>
+        </section>
+        <section><h2>My tickets</h2><div id="tickets"></div></section>
+      </div>
+    </div>
+    <p role="status" id="status"></p>
+  </main>
+</body></html>
